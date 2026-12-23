@@ -1,0 +1,5 @@
+Bounty make.fun: The Mosquito That Found You at 3 A.M. (slug u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46), entry 3.
+Brief: one-liner maks 100 karakter dari sudut pandang nyamuk yang menemukanmu jam 3 pagi — sebut waktu spesifik, tempat di kamar, dan gigitan spesifiknya, dengan suara smug si nyamuk.
+Judul: Blanket Custody
+Teks persis (85/100): 3:12 a.m. by the unplugged fan, I bit your left earlobe; blanket custody is mine now.
+Deliverable: repo publik GitHub (repo_url + commit_sha wajib); main.py stdlib menulis teks persis ke entry.txt di $MAKEFUN_OUTPUT_DIR.
